@@ -6,13 +6,15 @@ Alan M. Turing (1950), *Mind* 59(236), p. 433–460 · [link](https://doi.org/10
 
 1. **Problema anterior**: a pergunta "máquinas podem pensar?" depende de definir "máquina" e "pensar", o que não tem resposta objetiva. Turing troca a pergunta por um jogo que dá para observar.
 
-2. **Hipótese**: se um interrogador, conversando só por texto, não consegue distinguir a máquina do humano, não há motivo para negar que a máquina pensa. O jogo da imitação buscava quebrar a limitação imposta pelas diferenças de raciocínio e de respostas entre humanos e máquinas, pela visão de um interrogador.
+2. **Hipótese**: se um interrogador, conversando só por texto, não consegue distinguir a máquina do humano, não há motivo para negar que a máquina pensa. O jogo da imitação não busca eliminar as diferenças de raciocínio entre humanos e máquinas: ele substitui a pergunta filosófica sobre a capacidade de pensar por uma avaliação prática do comportamento observável, sob a perspectiva de um interrogador. A máquina não precisa necessariamente pensar como um humano para apresentar um comportamento semelhante.
 
 3. **Método**: o jogo da imitação. Um interrogador conversa por texto com um humano e com uma máquina e tenta descobrir quem é quem.
    - Por que texto: a tradução do pensamento e a análise por voz seriam mais custosas, e a máquina deixaria rastros visíveis de que não era humana. *(tutor)* O texto separa o intelecto dos traços físicos.
-   - Não basta ter uma super máquina treinada com os mais diversos conteúdos se ela não for preparada para o jogo. Em exatas, ou em qualquer outro assunto lógico, a máquina tem uma sutil vantagem sobre a mente humana. Mas em assuntos utópicos e inspirativos, que pedem uma análise a partir de experiências, sem pragmatismo e explorando a individualidade, aparece a real mente por trás do pensamento. *(tutor)* No diálogo do artigo, a máquina erra uma soma de propósito para parecer humana.
-   - **Máquina criança**: para Turing, o treinamento da máquina é como a mente de uma criança em formação. Ela começa como um livro vazio e é preenchida pelos professores na escola e pela vida em sociedade. *(tutor)* Turing divide em estado inicial, educação e experiência, e propõe ensinar com recompensa e punição, mais "canais não emocionais".
-   - Sobre a recompensa: o ensino por recompensa é um dos mais fáceis de aplicar, mas é o que mais limita a longo prazo, porque as recompensas são limitadas e, na ausência delas, não há motivo para prosseguir no aprendizado.
+   - Minha reflexão: não basta construir uma máquina com grande capacidade computacional e vasto conhecimento se ela não estiver preparada para o contexto em que será avaliada. Em problemas matemáticos e lógicos, as máquinas podem ter vantagem sobre os humanos; em questões subjetivas, criativas e ligadas às experiências individuais, fica mais complexa a distinção entre reproduzir comportamentos inteligentes e ter compreensão genuína. *(tutor)* No diálogo do artigo, a máquina erra uma soma de propósito para parecer humana.
+   - **Máquina-criança**: em vez de programar diretamente uma mente adulta, Turing propõe desenvolver uma estrutura inicial capaz de aprender, semelhante à mente de uma criança, e submetê-la a um processo educacional, como os professores na escola e a vida em sociedade. Isso não significa começar completamente vazio: a máquina já possui mecanismos que possibilitam o aprendizado. *(tutor)* Turing divide em estado inicial, educação e experiência.
+   - **Recompensa e punição**: Turing propõe ensinar com recompensas e punições, mais "canais não emocionais", e reconhece que esses mecanismos, isoladamente, são insuficientes para transmitir certos conhecimentos de maneira eficiente.
+   - Minha reflexão: o aprendizado baseado em recompensas levanta questionamentos sobre a autonomia da máquina. Até que ponto um sistema dependente de incentivos externos consegue continuar aprendendo, explorar novos conhecimentos e desenvolver comportamentos que não foram explicitamente incentivados?
+   - Minha reflexão: a capacidade de reproduzir uma resposta humana não implica necessariamente os mesmos processos cognitivos que levaram um humano àquela resposta.
 
 4. **Experimentos**: não há experimento. Turing faz previsões para cerca do ano 2000 *(tutor)*:
    - memória de cerca de 10^9 bits;
@@ -35,3 +37,16 @@ Alan M. Turing (1950), *Mind* 59(236), p. 433–460 · [link](https://doi.org/10
    - *(tutor)* Os limites da recompensa se ligam a recompensa esparsa e *reward hacking*, que aparecem na Fase 2.
 
 8. **Ideia de reprodução**: *(a preencher)*.
+
+## Conceitos-chave
+
+| Conceito | Importância |
+| --- | --- |
+| Jogo da imitação (*Imitation Game*) | Avaliação comportamental da inteligência. |
+| Máquina-criança (*Child Machine*) | Fundamentos conceituais das máquinas capazes de aprender. |
+| Objeção de Lady Lovelace | Discussão sobre a capacidade de uma máquina produzir algo original. |
+| Argumento da consciência | Diferença entre demonstrar inteligência e possuir experiência consciente. |
+| Aprendizado por recompensa e punição | Antecipação de ideias do aprendizado por reforço. |
+| Aprendizado por experimentação | Capacidade de modificar comportamentos por meio da experiência. |
+| Universalidade computacional | Um computador digital universal pode simular outras máquinas computacionais, respeitando seus limites de recursos. |
+| Imprevisibilidade | Possibilidade de uma máquina surpreender até mesmo seu criador. |
