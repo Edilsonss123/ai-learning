@@ -50,3 +50,8 @@ Alan M. Turing (1950), *Mind* 59(236), p. 433–460 · [link](https://doi.org/10
 | Aprendizado por experimentação | Capacidade de modificar comportamentos por meio da experiência. |
 | Universalidade computacional | Um computador digital universal pode simular outras máquinas computacionais, respeitando seus limites de recursos. |
 | Imprevisibilidade | Possibilidade de uma máquina surpreender até mesmo seu criador. |
+
+## Dúvidas
+
+- O que é pensar? Se a experiência da máquina é o treinamento prévio, isso equivale às experiências e vivências de uma pessoa? → resposta provisória: *(a preencher)*
+- Se humanos também aprendem por correlação, onde fica a linha entre sintaxe e semântica? → resposta provisória: *(a preencher)*
