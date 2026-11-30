@@ -62,7 +62,7 @@ git push            # o painel atualiza em ~1 minuto
 ## Ver o painel localmente
 
 ```bash
-python scripts/build_progress.py
-python -m http.server -d site 8000
+python3 scripts/build_progress.py
+python3 -m http.server -d site 8000
 # abra http://localhost:8000
 ```

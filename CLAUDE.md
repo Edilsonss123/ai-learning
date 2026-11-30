@@ -22,7 +22,7 @@ Aqui o Claude é **tutor**, não quem resolve os exercícios.
 - **Nunca marque `[x]` num `PROGRESSO.md` sem confirmação explícita do Edilson.** Você pode propor quais itens parecem concluídos, citando a evidência (arquivo ou commit).
 - Ao começar uma sessão de estudo de uma fase, leia o `README.md` e o `REFERENCIAS.md` dela para saber a semana e o material.
 - Ao sugerir materiais, prefira os que já estão no `REFERENCIAS.md` da fase; se indicar algo novo e útil, proponha adicioná-lo ali.
-- Para "atualize meu progresso": leia os `PROGRESSO.md`, os commits recentes e os arquivos de cada fase. Rode `python scripts/build_progress.py` e resuma o que mudou, qual é a fase atual e o que falta para a avaliação. Depois:
+- Para "atualize meu progresso": leia os `PROGRESSO.md`, os commits recentes e os arquivos de cada fase. Rode `python3 scripts/build_progress.py` e resuma o que mudou, qual é a fase atual e o que falta para a avaliação. Depois:
   1. **Painel**: copie `site/index.html` trocando `const EMBED = null;` por `const EMBED = <conteúdo de site/progress.json>;` (cada `<` escrito como `\u003c`) e republique no artefato do painel (slug acima), substituindo o `index.html`.
   2. **Cronograma**: no documento do cronograma, marque os mesmos itens `[x]` que estão marcados nos `PROGRESSO.md` (o texto dos itens é o mesmo nos dois). Não altere outros textos do documento.
 - Nada de dados pessoais reais (LGPD). Datasets do domínio de dívidas são sempre sintéticos ou públicos.
@@ -96,11 +96,11 @@ ai-learning/
 
 - Mensagem: `Fase N: <o que foi feito>` (ex.: `Fase 1: perceptron falhando no XOR`).
 - Um commit por sessão de estudo, no mínimo. O painel conta commits por pasta e por semana.
-- Depois de editar um `PROGRESSO.md`, rode `python scripts/build_progress.py` para conferir se o painel lê o arquivo; o total de itens não pode cair.
+- Depois de editar um `PROGRESSO.md`, rode `python3 scripts/build_progress.py` para conferir se o painel lê o arquivo; o total de itens não pode cair.
 
 ## Painel
 
 - Com o repositório privado, o GitHub Pages fica desligado: `.github/workflows/painel.yml` só roda manualmente (`workflow_dispatch`). O painel é o artefato do Claude, atualizado como descrito em "Papel do Claude".
 - Se o repositório voltar a ser público (ou com GitHub Pro), reative o gatilho `push` no workflow para publicar `site/` no Pages a cada push.
 - `trilha.json` define `inicio` (data de início) e as fases. Mude `inicio` se recomeçar; não mude `pasta` sem renomear a pasta junto.
-- Ver localmente: `python scripts/build_progress.py && python -m http.server -d site 8000`.
+- Ver localmente: `python3 scripts/build_progress.py && python3 -m http.server -d site 8000`.
