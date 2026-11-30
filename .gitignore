@@ -5,3 +5,8 @@ __pycache__/
 *.pt
 *.ckpt
 data/
+
+# Material de leitura baixado (direitos autorais; só os links ficam no git)
+01-historia/material/*.pdf
+01-historia/material/*.html
+01-historia/material/*.epub
