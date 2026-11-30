@@ -22,6 +22,11 @@ Marque `[x]` ao concluir, com link para a evidência, e faça commit. Regras em 
 - [ ] [O] Lei de escala em miniatura: 4 tamanhos de modelo
 - [ ] [O] Reproduzir uma tabela ou figura do Attention ou do Chinchilla
 
+## Leituras
+
+- [ ] [O] Ler Raschka, Build a Large Language Model (From Scratch), caps. 2–5
+- [ ] [O] Ficha de leitura: Vaswani et al. (2017), Attention Is All You Need
+
 ## Avaliação
 
 - [ ] [Explicar] Self-attention com fórmula e exemplo numérico de 3 tokens

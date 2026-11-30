@@ -19,6 +19,11 @@ Marque `[x]` ao concluir, com link para a evidência, e faça commit. Regras em 
 - [ ] [O] Heurística nula × Manhattan × inadmissível no A*
 - [ ] [O] Ablação de ε no Q-learning: recompensa média por episódio
 
+## Leituras
+
+- [ ] [O] Ler Russell & Norvig, caps. 3, 5, 6 e 7–9
+- [ ] [O] Ler Sutton & Barto, Reinforcement Learning: An Introduction, caps. 1, 2, 3 e 6.5
+
 ## Avaliação
 
 - [ ] [Explicar] Por que A* com heurística admissível é ótimo; por que sistemas especialistas não escalaram

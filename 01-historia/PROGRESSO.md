@@ -16,6 +16,14 @@ Marque `[x]` ao concluir, com link para a evidência, e faça commit. Regras em 
 
 - [ ] [O] Épocas até convergir em AND × erro em XOR, variando taxa de aprendizado e inicialização
 
+## Leituras
+
+- [ ] [O] Ler Russell & Norvig, Inteligência Artificial: Uma Abordagem Moderna, cap. 1
+- [ ] [O] Ler Melanie Mitchell, Artificial Intelligence: A Guide for Thinking Humans
+- [x] [O] Ficha de leitura: Turing (1950), Computing Machinery and Intelligence → [ficha](papers/turing-1950-computing-machinery.md)
+- [ ] [O] Ficha de leitura: Rosenblatt (1958), The Perceptron
+- [ ] [O] Ficha de leitura: Weizenbaum (1966), ELIZA
+
 ## Avaliação
 
 - [ ] [Explicar] Causas dos dois invernos da IA e por que XOR derrubou o perceptron
