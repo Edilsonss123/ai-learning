@@ -20,7 +20,7 @@ Alan M. Turing (1950), *Mind* 59(236), p. 433–460 · [link](https://doi.org/10
    - "máquinas pensam" viraria expressão comum, sem causar estranheza.
 
 5. **Resultados** (como as previsões se saíram):
-   - Memória: a primeira previsão se cumpriu por volta de 2008. *(tutor)* Pelo número de 10^9 bits, cerca de 125 MB, isso já era comum por volta de 1999.
+   - Memória: a primeira previsão se cumpriu por volta de 1999, quando 10^9 bits (cerca de 125 MB) já era comum.
    - Jogo: hoje é quase impossível o interrogador descobrir uma máquina treinada para o jogo quando a saída é escrita. Se for falada, ainda é possível descobrir pela voz robotizada e metálica. *(tutor)* Em 2000 não se cumpriu (Prêmio Loebner); se cumpriu com LLMs, no estudo de 2025 em que o GPT-4.5 foi tomado por humano 73% das vezes.
    - "Máquinas pensam": o último ponto estava em evolução no fim do século passado e, com as LLMs, se consolidou. Mas o que é pensar? Turing usa as experiências e vivências de uma pessoa como analogia; a experiência da máquina é o treinamento prévio.
 
