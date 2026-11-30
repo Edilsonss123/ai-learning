@@ -17,6 +17,10 @@ Marque `[x]` ao concluir, com link para a evidência, e faça commit. Regras em 
 
 - [ ] [O] Reprodução de paper com a ficha de 5 itens
 
+## Leituras
+
+- [ ] [O] Ler Chip Huyen, AI Engineering, caps. 1, 4 e 10
+
 ## Avaliação
 
 - [ ] [Explicar] Arquitetura e decisões para um engenheiro sênior

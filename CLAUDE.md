@@ -67,6 +67,7 @@ ai-learning/
 
 - Uma ficha por paper em `papers/`, nome `<primeiro-autor>-<ano>-<slug>.md` (ex.: `vaswani-2017-attention.md`), a partir de [`templates/PAPER.md`](templates/PAPER.md).
 - A reprodução de um paper é um experimento (`expNN-repro-<slug>/`) que linka a ficha.
+- Leituras contam no painel pela seção `## Leituras` do `PROGRESSO.md`: livros como `Ler <autor>, <título>, <capítulos>` e papers como `Ficha de leitura: <autor> (<ano>), <título>`. Um paper só é marcado `[x]` com a ficha pronta, linkada no fim da linha.
 
 ### Notas e diário
 
@@ -81,7 +82,7 @@ ai-learning/
 - Só marque `[x]` quando houver evidência no repositório. Acrescente o link ao final da linha:
   `- [x] [O] Perceptron de Rosenblatt em NumPy treinado em AND e OR → [ex02](ex02-perceptron/)`
 - Não renomeie nem reordene itens existentes; para algo novo, adicione uma linha com nível.
-- Não mude os títulos das seções (`## Exercícios`, `## Experimentos`, `## Avaliação`, `## Diário`).
+- Não mude os títulos das seções (`## Exercícios`, `## Experimentos`, `## Leituras`, `## Avaliação`, `## Diário`).
 
 ### Avaliação da fase
 

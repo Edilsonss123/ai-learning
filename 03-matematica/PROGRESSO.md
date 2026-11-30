@@ -19,6 +19,10 @@ Marque `[x]` ao concluir, com link para a evidência, e faça commit. Regras em 
 
 - [ ] [O] Taxa de aprendizado lenta × ideal × divergente na regressão linear
 
+## Leituras
+
+- [ ] [O] Ler Mathematics for Machine Learning (Deisenroth, Faisal, Ong), caps. 2–8
+
 ## Avaliação
 
 - [ ] [Explicar] O que é um gradiente e por que a regra da cadeia permite treinar redes

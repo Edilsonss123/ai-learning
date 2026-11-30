@@ -23,6 +23,10 @@ Marque `[x]` ao concluir, com link para a evidência, e faça commit. Regras em 
 - [ ] [O] Matriz de confusão e as 30 imagens mais erradas
 - [ ] [C] Reproduzir em pequena escala o resultado principal da ResNet
 
+## Leituras
+
+- [ ] [O] Ler Dive into Deep Learning (d2l.ai), caps. 3 e 5–12
+
 ## Avaliação
 
 - [ ] [Explicar] Backprop no quadro para uma rede de 2 camadas

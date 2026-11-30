@@ -22,6 +22,16 @@ Marque `[x]` ao concluir, com link para a evidência, e faça commit. Regras em 
 - [ ] [O] Classificar falhas: recuperação, alucinação, instrução
 - [ ] [C] Esquecimento após fine-tuning
 
+## Leituras
+
+- [ ] [O] Ler Chip Huyen, AI Engineering, caps. 2–10
+- [ ] [O] Ler Raschka, Build a Large Language Model (From Scratch), caps. 6–7
+- [ ] [O] Ficha de leitura: Ouyang et al. (2022), InstructGPT
+- [ ] [O] Ficha de leitura: Hu et al. (2021), LoRA
+- [ ] [O] Ficha de leitura: Rafailov et al. (2023), DPO
+- [ ] [O] Ficha de leitura: Lewis et al. (2020), RAG
+- [ ] [O] Ficha de leitura: Yao et al. (2022), ReAct
+
 ## Avaliação
 
 - [ ] [Explicar] SFT × RLHF × DPO; quando RAG em vez de fine-tuning

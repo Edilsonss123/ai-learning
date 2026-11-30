@@ -20,6 +20,10 @@ Marque `[x]` ao concluir, com link para a evidência, e faça commit. Regras em 
 - [ ] [O] Análise de 20 falsos positivos e 20 falsos negativos
 - [ ] [C] Ablação de features: impacto no F1
 
+## Leituras
+
+- [ ] [O] Ler An Introduction to Statistical Learning with Python (ISLP), caps. 2, 4, 5, 6, 8, 9 e 12
+
 ## Avaliação
 
 - [ ] [Explicar] Viés × variância; por que acurácia engana em dados desbalanceados
