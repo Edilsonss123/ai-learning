@@ -25,3 +25,4 @@ Marque `[x]` ao concluir, com link para a evidência, e faça commit. Regras em 
 ## Diário
 
 Uma linha por sessão de estudo: `- AAAA-MM-DD: o que estudou`. Aparece no painel.
+- 2026-11-30: Leitura de Turing (1950), jogo da imitação, previsões e objeções; ficha e nota registradas
